@@ -11,17 +11,6 @@
 - <b>Back-End</b>: C++, Python, Node.js
 - <b>Concepts</b>: Clean architecture
 
-<h2> 🔭&nbsp&nbspInterests</h2> 
-
-- Community & Music
-- Non-profits
-- New tech
-
-<h2>🔭&nbsp&nbspI’m currently working on ...</h2>
-
-- Using AI to make strong, clean, editable projects
-- Projects that leverage technology to maximize education
-
 <h2>📫&nbsp&nbspContact</h2>
 <p></p>
 
